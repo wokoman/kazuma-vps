@@ -1,8 +1,8 @@
 ---
 forgejo_enabled: false
 
-forgejo_version: "17.0.3"
-forgejo_checksum: "sha256:f9188d197d6ec5100165100a12ba71612e86f3dba772ad99eebc897c439fe79a"
+forgejo_version: "17.0.4"
+forgejo_checksum: "sha256:729c637657b305cc8ad60feadeef1f9774cfee07399a6c3299558033d1e7249e"
 
 forgejo_app_name: "Forgejo"
 forgejo_http_port: 3000
