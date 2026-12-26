@@ -1,4 +1,4 @@
 ---
 # Pinned and held: Miniflux runs its DB migrations on start, and they are one-way.
-miniflux_version: "2.3.6"
-miniflux_checksum: "3eee27d4b3da4ec54c8b49aa2601c906e92f968c50a9398aa30ad0558734dfc4"
+miniflux_version: "2.3.7"
+miniflux_checksum: "90090bb08a5d7775ce417b00c4be64cc73ac04d1b6e8868f28ef148eae0f2811"
